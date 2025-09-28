@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    background-color: black;
+}
+header {
+    background: black;
+    color: white;
+    padding: 2rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 255, 0, 0.1), 0 -2px 4px rgba(0, 255, 0, 0.05);
+}
+nav {
+    width: 98%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+nav  .logoName{
+    font-size: 1.4rem;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+nav .logoName img{
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+.showSvg {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.hideSvg{
+    display: none;
+}
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+nav ul a:hover {
+    color: #00d4ff;
+}
+.menu-icon {
+    display: none;
+}
+main{
+    padding-top: 86px;
+} 
+.hero {
+    width: 100%;
+    color: white;
+    text-align: left;
+    padding: 10rem 4rem 10rem;
+}
+.overlay{
+    position: absolute;
+    top: 10%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    overflow: hidden;
+}
+.wrapper{
+    position: relative;
+    top: 23%;
+    left: 10%;
+}
+.topGraphic{
+    position: relative;
+    top: 45%; 
+    left: 50%;
+    z-index: -2; 
+    transform: translate(-50%, -50%); 
+    width: 10vw;
+    height: auto; 
+    border-radius: 1rem;
+}
+.mainGraphic{
+    position: relative;
+    top: 20%; 
+    left: 70%; 
+    z-index: -1;
+    transform: translate(-50%, -50%); 
+    width: 30vw;
+    height: auto; 
+    border-radius: 1rem;
+}
+.bottomGraphic{
+    position: relative;
+    top: 15%; 
+    z-index: -2;
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    width: 15vw;
+    height: auto; 
+    border-radius: 1rem;
+}
+.logo{
+    position: absolute;
+    top: 12rem; 
+    left: 9rem; 
+    transform: translate(-50%, -50%); 
+    width: 10rem;
+    height: auto; 
+}
+.hero h2 {
+    font-size: 3rem;
+    padding-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    max-width: 600px;
+    margin: 0 0 2rem;
+}
+
+.hero a {
+    background: #00d4ff;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.hero a:hover {
+    background: #00aacc;
+}
+
+.section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+.about p {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 1.3rem;
+    text-align: center;
+    color: white;
+
+}
+#features{
+    max-width: 1400px;
+    margin-top: 2rem; 
+}
+.features{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.feature-card {
+    background: #11111a;
+    padding: 2rem 2rem;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+}
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+footer {
+    background: #11111a;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+.light-mode {
+    background-color: #F1F1F1;
+    color: black;
+}
+.light-mode header, .light-mode .showNav {
+    background: white;
+    color: black;
+}
+.light-mode .menuColor{
+    filter: invert(1);
+}
+.light-mode p, .light-mode h2, .light-mode h3, .light-mode a,  .light-mode .section h2{
+    color: black;
+}
+.light-mode #home a {
+    color: white;
+}
+.light-mode .feature-card, .light-mode footer{
+    background: white;
+
+}
+@media (max-width: 1200px) {
+    .overlay{
+        filter: blur(5px);
+        opacity: 0.5;
+        z-index: -3;
+    }
+    .light-mode .overlay{
+        filter: blur(5px);
+        /* z-index: -3; */
+        z-index: 0;
+        opacity: 0.2;
+    }
+    .hero{
+        background: rgba(0, 0, 0, 0.5);
+    }
+    .light-mode .hero{
+        background: #F1F1F1;
+        z-index: 2;
+        font-weight: bold;
+    }
+}
+@media (max-width: 768px) {
+    nav  .logoName img{
+        width: 4rem;
+        height: 4rem;
+    }
+    .hideNav{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+    .showSvg {
+        margin-top: 2px;
+    }
+    .showNav{
+        position: absolute;
+        right: 5%;
+        top: 80%;
+        background-color: #11111a;
+        border-radius: 0.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0;
+    }
+    .showNav a {
+        margin: 0;
+        width: 14rem;
+        border-top: 2px solid #333534;
+        padding: 1rem 0rem 1rem 1rem;
+    }
+    .showNav a:hover{
+        width: 13.8rem;
+        padding: 0.8rem 0rem 0.8rem 0.8rem;
+        background-color: #333534;
+        border-radius: 0.5rem;
+    }
+    .light-mode .showNav a:hover{
+        background-color: #F1F1F1;
+        color: #00d4ff;
+    }
+    .showNav a:first-child{
+        border-top: none;
+    }
+    main{
+        padding-top: 60px;
+    }
+    .menu-icon {
+        display: block;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+}

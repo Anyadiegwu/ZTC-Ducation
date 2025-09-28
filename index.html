@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ZTC-Ducation</title>
+    <link rel="icon" type="image/png" href="logo.jpg">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logoName"><img src="logoDark.svg" alt="logo"class="logoN"><p>ZTC-Ducation</p></a>
+            <ul>
+                <ul class="hideNav">
+                    <a href="#home">Home</a>
+                    <a href="#about">About ZenChain</a>
+                    <a href="#features">Features</a>
+                    <a href="https://zenchain.io" target="_blank">Official Site</a>
+                </ul>
+                <img src="light_mode_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Light Mode" onclick="toggleMode(1)"class="showSvg lightSvg" id="lightSvg">
+                <img src="dark_mode_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Dark Mode" onclick="toggleMode(2)" class="hideSvg darkSvg menuColor"
+                id="darkSvg">
+                <img src="menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Menu" class="menu-icon menuColor" onclick="showNot(this)">
+            </ul>
+        </nav>
+    </header>
+    <main class="border">
+        <section class="hero" id="home">
+            <div class="content">
+                <img src="logoDark.svg" alt="Logo" class="logo">
+                <h2>Discover ZenChain</h2>
+                <p>Learn about the next-generation Layer 1 blockchain that bridges Bitcoin and Ethereum ecosystems for seamless interoperability.</p>
+                <a href="#about">Explore Now</a>
+            </div>
+        </section>
+            <div class="overlay">
+                <div class="wrapper">
+                <img src="top-right.jpg" alt="Logo" class="topGraphic">
+                </div>
+                <img src="main.jpg" alt="Logo" class="mainGraphic">
+                <img src="bottom-right.jpg" alt="Logo" class="bottomGraphic">
+            </div>
+
+        <section class="section about" id="about">
+            <h2>What is ZenChain?</h2>
+            <p>ZenChain is a Layer 1 blockchain designed to enhance cross-chain interoperability, combining Bitcoin’s robust security with Ethereum’s programmability. It supports EVM-compatible smart contracts, enabling developers to build decentralized applications (dApps) with ease. With features like fast block times and a unique Cross-Liquidity Consensus Mechanism (CLCM), ZenChain powers secure and efficient asset transfers across blockchains, making it ideal for DeFi, NFTs, and more.</p>
+        </section>
+
+        <section class="section feature" id="features">
+            <h2>Key Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Cross-Chain Interoperability</h3>
+                    <p>Seamlessly transfer assets between Bitcoin, Ethereum, and other blockchains with trust-minimized bridges.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>EVM Compatibility</h3>
+                    <p>Build dApps using familiar Ethereum tools and smart contracts with ZenChain’s EVM support.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Fast Transactions</h3>
+                    <p>Experience 6-second block times for quick and efficient transaction processing.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Scalable Design</h3>
+                    <p>Forkless upgrades ensure ZenChain remains adaptable and scalable without network disruptions.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 ZTC-Ducation. Learn more at <a href="https://zenchain.io" target="_blank">zenchain.io</a> or check the <a href="https://docs.zenchain.io" target="_blank">official documentation</a>.</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
